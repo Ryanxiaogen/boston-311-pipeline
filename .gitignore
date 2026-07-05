@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Data (large, reproducible via download.py)
+data/raw/*.csv
+data/processed/*.csv
+
+# DuckDB database (reproducible via load_duckdb.py)
+db/*.duckdb
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Jupyter
+.ipynb_checkpoints/
